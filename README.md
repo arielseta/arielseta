@@ -25,8 +25,14 @@ Estou aberto a oportunidades que envolvam tecnologia, liderança, modernização
 
 # Publicações
 
+* Visualização De Dados Educacionais e a BNCC: Interface Para Acompanhamento Na Educação Infantil  
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20775003.svg?style=flat-square&link=https://doi.org/10.5281/zenodo.20775003)](https://doi.org/10.5281/zenodo.20775003)
+
+* Control In & Out: Sistema de Controle de Entradas e Saídas para Multimarcas  
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20774758.svg?style=flat-square&link=https://doi.org/10.5281/zenodo.20774758)](https://doi.org/10.5281/zenodo.20774758)
+
 * Protótipo de Plataforma de Fluxo para Auxílio aos Estudantes do Curso de Engenharia de Computação da UNIVESP  
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.12727128.svg?style=flat-square&link=https://doi.org/10.5281/zenodo.12727128)](https://doi.org/10.5281/zenodo.12724235)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.12727128.svg?style=flat-square&link=https://doi.org/10.5281/zenodo.12727128)](https://doi.org/10.5281/zenodo.12727128)
 
 * Sistema de Controle Financeiro  
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.12727733.svg?style=flat-square&link=https://doi.org/10.5281/zenodo.12727733)](https://doi.org/10.5281/zenodo.12727733)

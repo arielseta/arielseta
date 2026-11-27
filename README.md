@@ -25,6 +25,9 @@ Estou aberto a oportunidades que envolvam tecnologia, liderança, modernização
 
 # Publicações
 
+* Sistema de análise epidemiológica territorial para otimização da gestão e navegação do cuidado para o município de Marília/SP  
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24598933.svg?style=flat-square&link=https://doi.org/10.5281/zenodo.24598933)](https://doi.org/10.5281/zenodo.24598933)
+
 * Visualização De Dados Educacionais e a BNCC: Interface Para Acompanhamento Na Educação Infantil  
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20775003.svg?style=flat-square&link=https://doi.org/10.5281/zenodo.20775003)](https://doi.org/10.5281/zenodo.20775003)
 
